@@ -101,7 +101,7 @@ ethers = { version = "2.0.11", git = "https://github.com/gakonst/ethers-rs" } # 
 alloy = { version = "0.11.1", features = ["providers", "json-rpc"] }
 fastlz-rs = "0.0.3"
 
-bytes = "1.7.1"
+bytes = "1.11.1"
 data-encoding = "2.6.0"
 base64 = "0.22"
 bs58 = "0.5"
