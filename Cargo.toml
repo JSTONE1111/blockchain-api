@@ -57,7 +57,7 @@ aws-config = "1.1"
 aws-sdk-s3 = "1.13"
 deadpool-redis = "0.14"
 moka = "0.12"
-sqlx = { version = "0.7.4", features = [
+sqlx = { version = "0.8.1", features = [
     "runtime-tokio-native-tls",
     "postgres",
     "chrono",
@@ -101,7 +101,7 @@ ethers = { version = "2.0.11", git = "https://github.com/gakonst/ethers-rs" } # 
 alloy = { version = "0.11.1", features = ["providers", "json-rpc"] }
 fastlz-rs = "0.0.3"
 
-bytes = "1.7.1"
+bytes = "1.11.1"
 data-encoding = "2.6.0"
 base64 = "0.22"
 bs58 = "0.5"
